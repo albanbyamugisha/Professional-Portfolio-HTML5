@@ -1,31 +1,48 @@
 # Group A Professional Portfolio
 
-This repository contains the Group A project for SWE2106 Internet Technologies and Web Design.
+A five-page portfolio website written in semantic HTML5, made by Group A for SWE2106 Internet Technologies and Web Design.
 
-The project is a five-page professional portfolio built with semantic HTML5. It demonstrates page structure, accessibility, multimedia, lists, tables, forms and Git collaboration.
+## What it does
 
-## Pages
+The site introduces the group and shows what we learned about semantic HTML5, accessibility, multimedia, lists, tables, forms and Git collaboration.
 
-- `index.html` - Home
-- `about.html` - About
-- `gallery.html` - Gallery
-- `data.html` - Data
-- `contact.html` - Contact
+| Page | What is on it |
+| --- | --- |
+| `index.html` | Home: who we are and an overview of the other pages |
+| `about.html` | About: milestones, technical terms and future goals |
+| `gallery.html` | Gallery: images and two videos |
+| `data.html` | Data: a table of technical skills |
+| `contact.html` | Contact: a message form and the list of members |
 
-## Project Folders
+The contact form has no server behind it, so it does not send anything.
 
-- `design/` - sitemap, wireframes and design document
-- `images/` - images used in the portfolio
+## Built with
+
+HTML5 only. There is no CSS framework, JavaScript or build step.
+
+## How to run it
+
+Download or clone the repository and open `index.html` in a web browser. Nothing needs to be installed.
+
+## Folder layout
+
+- `design/` - sitemap, wireframes (draw.io files and PNG exports) and the design document
+- `images/` - images used in the gallery
 - `videos/` - videos used in the gallery
 
-## Group A Members
+## Known limits
 
-1. Akisimire Timothy - 2025/BSE/031/PS
-2. Odongo Emmanuel Bilal - 2025/BSE/142/PS
-3. Mumbere Edwin - 2025/BSE/112/PS
-4. Tibamanya Davis - 2025/BSE/172/PS
-5. Asuma Kadde Kevin - 2025/BSE/045/PS
-6. Ocero Brian - 2025/BSE/141/PS
-7. Nsubuga Francis - 2025/BSE/243/PS
-8. Arusio Simon Peter - 2025/BSE/041/PS
-9. Byamugisha Alban - 2025/BSE/062/PS
+- The pages have no stylesheet, so they use the browser's default styling.
+- `images/` also holds a few files that no page uses, including a `.HEIC` photo.
+
+## Group A members
+
+1. Akisimire Timothy
+2. Odongo Emmanuel Bilal
+3. Mumbere Edwin
+4. Tibamanya Davis
+5. Asuma Kadde Kevin
+6. Ocero Brian
+7. Nsubuga Francis
+8. Arusio Simon Peter
+9. Byamugisha Alban
