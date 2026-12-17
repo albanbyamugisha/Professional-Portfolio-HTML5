@@ -16,7 +16,14 @@ The site introduces the group and shows what we learned about semantic HTML5, ac
 
 The contact form has no server behind it, so it does not send anything.
 
-## Built with
+## Tech stack
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/icons/html5.svg" width="36" height="36" alt=""><br>HTML</td>
+    <td align="center"><img src="docs/icons/git.svg" width="36" height="36" alt=""><br>Git</td>
+  </tr>
+</table>
 
 HTML5 only. There is no CSS framework, JavaScript or build step.
 
